@@ -5,12 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sanskrithi — AI/ML Engineering</title>
 <meta name="description" content="Sanskrithi — AI/ML engineering student. Portfolio.">
+<meta name="theme-color" content="#08080D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sanskrithi — AI/ML Engineering">
+<meta property="og:description" content="Sanskrithi — AI/ML engineering student. Portfolio.">
+<meta property="og:url" content="https://sanskrithi77.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3l12 6.5v13L16 29 4 22.500v-13z' fill='%2308080D' stroke='%23FF2E92' stroke-width='2'/%3E%3Cpath d='M4 9.500L16 16l12-6.500M16 16v13' fill='none' stroke='%2339FF88' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
+
+<canvas id="net" aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <p class="prompt" aria-hidden="true">sanskrithi@portfolio:<span class="prompt-path" id="path">~/intro</span><span class="caret"></span></p>
+  <div class="quick">
+    <a href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
+    <a href="https://www.linkedin.com/in/sanskrithi7" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:sanskrithi07@gmail.com">Email</a>
+  </div>
+</header>
 
 <main>
   <nav class="menu" aria-label="Section navigation">
@@ -27,6 +44,8 @@
 
       <!-- FRONT: Intro -->
       <div class="cube-face cube-face-front">
+        <div class="bar" aria-hidden="true"><span>intro.py</span><span>1 / 6</span></div>
+        <div class="body">
         <p class="kicker">AI/ML Engineering · Software &amp; Product · Chief — Design, Media, VFX &amp; PR</p>
         <h1 class="face-heading">Sanskrithi</h1>
         <p class="face-text">
@@ -41,12 +60,19 @@
           <span class="tag">AI Workflow Design</span>
           <span class="tag">Cross-functional Leadership</span>
         </div>
+        <div class="actions">
+          <button class="cta" type="button" data-go="top">View projects</button>
+          <a class="cta cta-alt" href="resume.pdf" download>Download Résumé</a>
+        </div>
+        </div>
       </div>
 
       <!-- RIGHT: Work -->
       <div class="cube-face cube-face-right">
-        <p class="face-subtitle">Work</p>
-        <div class="entry">
+        <div class="bar" aria-hidden="true"><span>work.log</span><span>2 / 6</span></div>
+        <div class="body">
+        <h2 class="face-subtitle">Work</h2>
+        <div class="entry is-live">
           <h4 class="entry-date">Mar 2026 — Present</h4>
           <div class="entry-info">
             <h4 class="entry-title">HLTY.Beings — Intern, Software Developer AI/ML</h4>
@@ -66,7 +92,7 @@
             </p>
           </div>
         </div>
-        <div class="entry">
+        <div class="entry is-live">
           <h4 class="entry-date">2025 — Present</h4>
           <div class="entry-info">
             <h4 class="entry-title">RenderDrops — Chief of Design, Media &amp; PR</h4>
@@ -75,11 +101,14 @@
             </p>
           </div>
         </div>
+        </div>
       </div>
 
       <!-- BACK: Education -->
       <div class="cube-face cube-face-back">
-        <p class="face-subtitle">Education</p>
+        <div class="bar" aria-hidden="true"><span>education.yml</span><span>3 / 6</span></div>
+        <div class="body">
+        <h2 class="face-subtitle">Education</h2>
         <div class="entry">
           <h4 class="entry-date">2024 — 2028</h4>
           <div class="entry-info">
@@ -93,11 +122,14 @@
             </p>
           </div>
         </div>
+        </div>
       </div>
 
       <!-- LEFT: Achievements -->
       <div class="cube-face cube-face-left">
-        <p class="face-subtitle">Achievements</p>
+        <div class="bar" aria-hidden="true"><span>achievements.json</span><span>4 / 6</span></div>
+        <div class="body">
+        <h2 class="face-subtitle">Achievements</h2>
         <div class="cert-row">
           <h4 class="cert-date">2026</h4>
           <div class="cert-info">
@@ -119,31 +151,35 @@
             </p>
           </div>
         </div>
+        </div>
       </div>
 
       <!-- TOP: Projects -->
       <div class="cube-face cube-face-top">
-        <p class="face-subtitle">Projects</p>
+        <div class="bar" aria-hidden="true"><span>projects/</span><span>5 / 6</span></div>
+        <div class="body">
+        <h2 class="face-subtitle">Projects</h2>
         <div class="projects">
           <div class="project-border">
             <div class="project-wrapper">
               <p class="app-title">Insights Agent</p>
-              <p class="app-desc app-desc-long">
-                Streamlit · Pipedream · LLMs<br><br>
+              <ul class="stack"><li>Streamlit</li><li>Pipedream</li><li>LLMs</li></ul>
+              <p class="app-desc">
                 An automated pipeline that analyzes social media niches and generates content
                 strategy recommendations. Workflow orchestration built in Pipedream to pull and
                 process social data, with an LLM layer for niche and trend analysis, surfaced
                 through a Streamlit interface — cutting down manual research time for content
                 planning.
               </p>
+              <ol class="flow" aria-label="Insights Agent pipeline"><li>Social data</li><li>Pipedream</li><li>LLM analysis</li><li>Streamlit</li></ol>
               <a class="visit-app" href="https://insights-agent-rtciym4occnvvuay8watmu.streamlit.app/" target="_blank" rel="noopener">Open live app →</a>
             </div>
           </div>
           <div class="project-border">
             <div class="project-wrapper">
               <p class="app-title">HLTY Rooted — Health-Tech PWA &amp; AI WhatsApp Chatbot</p>
-              <p class="app-desc app-desc-long">
-                React · TypeScript · Vite · Flask · Supabase · Gemini AI<br><br>
+              <ul class="stack"><li>React</li><li>TypeScript</li><li>Vite</li><li>Flask</li><li>Supabase</li><li>Gemini AI</li></ul>
+              <p class="app-desc">
                 Led the architecture and build of a health-tech PWA for parents, moving AI-powered
                 Q&amp;A off WhatsApp (to meet Meta's platform compliance requirements) into a
                 dedicated React/TypeScript frontend, with WhatsApp retained only for onboarding via
@@ -153,19 +189,25 @@
                 flagging critical gaps — race conditions, session identity, and data-compliance
                 risk — before rollout.
               </p>
+              <ol class="flow" aria-label="HLTY Rooted architecture"><li>WhatsApp onboarding</li><li>Magic link</li><li>React PWA</li><li>Flask API</li><li>Supabase + Gemini</li></ol>
             </div>
           </div>
+        </div>
         </div>
       </div>
 
       <!-- BOTTOM: Contact -->
       <div class="cube-face cube-face-bottom">
-        <p class="face-subtitle">Contact</p>
+        <div class="bar" aria-hidden="true"><span>contact.sh</span><span>6 / 6</span></div>
+        <div class="body">
+        <h2 class="face-subtitle">Contact</h2>
         <a class="contact-line" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sanskrithi07@gmail.com" target="_blank" rel="noopener">sanskrithi07@gmail.com</a>
         <a class="contact-line" href="https://www.linkedin.com/in/sanskrithi7" target="_blank" rel="noopener">linkedin.com/in/sanskrithi7</a>
+        <button class="copy" type="button" data-copy="sanskrithi07@gmail.com">Copy email</button>
         <div class="contact-actions">
           <a href="mailto:sanskrithi07@gmail.com?subject=Let%27s%20work%20together" class="contact-cta">Work together</a>
           <a href="resume.pdf" download class="contact-cta contact-cta-alt">Download Résumé</a>
+        </div>
         </div>
       </div>
 
@@ -173,6 +215,8 @@
   </section>
 </main>
 
-<script src="script.js?v=4"></script>
+<footer class="hint">Scroll, swipe, or use the ← → keys to rotate the cube</footer>
+
+<script src="script.js?v=5"></script>
 </body>
 </html>
